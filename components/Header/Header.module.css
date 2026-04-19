@@ -1,0 +1,28 @@
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.inner {
+    display: flex;
+    flex-direction: row;
+    margin-top: 28px;
+    margin-bottom: 28px;
+}
+
+.logo{
+    margin-left: 64px;
+}
+
+.navi {
+    margin: 0 auto;
+}
+.nav {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 32px;
+ 
+}
