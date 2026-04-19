@@ -41,7 +41,10 @@ export interface CamperDetail extends Camper {
 }
 
 export interface CampersResponse {
+  page: number;
+  perPage: number;
   total: number;
+  totalPages: number;
   items: Camper[];
 }
 
@@ -55,3 +58,8 @@ export interface CamperFilters {
 export interface BookingResponse {
   message: string;
 }
+
+export interface BookingRequest {
+    name: string;
+    email: string;
+};
